@@ -1,4 +1,4 @@
-# ❤️ Heart Disease Detection System
+# ❤️ Heart Disease Prediction System
 
 ## 📌 Project Overview
 This project is a **Heart Disease Detection System** developed as a **Semester Project** for the course **Introduction to Data Science (Fall 2025)**.
